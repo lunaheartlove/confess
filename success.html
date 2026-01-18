@@ -85,21 +85,18 @@
         }
 
         .open-btn {
-            padding: 14px 44px;
-            font-size: 1.1rem;
+            padding: 14px 48px;
+            font-size: 1.15rem;
             font-family: 'Mali', cursive;
             border: none;
             border-radius: 30px;
             background: #03a9f4;
             color: #ffffff;
             cursor: pointer;
-            box-shadow: 0 6px 18px rgba(3, 169, 244, 0.35);
-            transition: transform 0.15s ease, background 0.15s ease;
         }
 
         .open-btn:hover {
             background: #039be5;
-            transform: translateY(-1px);
         }
 
         .heart {
@@ -281,7 +278,7 @@
         function createHeart() {
             const heart = document.createElement("div");
             heart.className = "heart";
-            heart.innerText = "♥";
+            heart.innerText = "💙";
             heart.style.left = Math.random() * 100 + "vw";
             heart.style.fontSize = (14 + Math.random() * 18) + "px";
             heart.style.animationDuration = (4 + Math.random() * 3) + "s";
